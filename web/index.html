@@ -287,7 +287,7 @@ table {
 .main {
   flex: 1;
   overflow-y: auto;
-  overflow-x: hidden;
+  overflow-x: clip;   /* prevents scroll context; children still scroll */
   padding: 2rem 2.5rem;
   scroll-behavior: smooth;
 }
@@ -597,7 +597,7 @@ table {
   background: var(--cream);
   border: 1px solid var(--warm-200);
   border-radius: var(--radius);
-  overflow: hidden;
+  overflow-x: auto;
   box-shadow: var(--shadow-sm);
 }
 
